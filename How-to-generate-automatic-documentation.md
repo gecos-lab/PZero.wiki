@@ -10,79 +10,101 @@
 1. Install sphinx and sphinx_rtd_theme
 
    ```
-   conda/pip install sphinx sphinx_rtd_theme
+    conda/pip install sphinx sphinx_rtd_theme
    ```
 
 
 2. Create 'docs' folder:
    ```	
-   mkdir docs
+    mkdir docs
    ```
 
 3. Enter inside the folder and run sphinx-quickstart:
    ```	
-   cd docs
-   sphinx-quickstart
+    cd docs
+    sphinx-quickstart
    ```
 
-Edit "conf.py" file:
-	- uncomment 
-			import os
-			import sys
-			sys.path.insert(0, os.path.abspath('.'))
+***
+
+## Configuration from scratch:
+
+1. Edit "conf.py" file:
+
+   * Uncomment these lines
+	```
+	 import os
+	 import sys
+	 sys.path.insert(0, os.path.abspath('.'))
+	```
+
+
+   * Change the last line from ```sys.path.insert(0, os.path.abspath('.'))``` to ```sys.path.insert(0, os.path.abspath('..'))```
+   (this is needed for setting the parent folder as a sphinx source folder)
 	
-	- change from sys.path.insert(0, os.path.abspath('.')) to sys.path.insert(0, os.path.abspath('..'))
-		this is for setting the parent folder as a sphinx source folder
+   * Add these extensions or more (those are optional except for the first one):
+	```
+	 extensions = [
+    		 'sphinx.ext.autodoc',
+    		 'sphinx.ext.viewcode',
+    		 'sphinx.ext.napoleon'
+		 ]	
+	 ```
+
+   * Change html theme (optional):
+	 ```
+	 html_theme = 'sphinx_rtd_theme'
+	 ```
+
+
+2. Return in the 'PZero' folder and create auto-doc for 'pzero' folder:
+	 ```
+	  cd ..
+	  sphinx-apidoc -o . ../pzero
+	 ```
+
+
+
+3. Add 'modules' inside "index.rst" after the line ```:caption: Contents:```:
+	 ```
+	 .. toctree::
+   	 :maxdepth: 2
+   	 :caption: Contents:
+
+   	 modules
+	 ```
+
+## Generate automatic documentation:
+
+1. To generate HTML pages with documentation run the following command inside the 'docs' folder (make clean html needs to be used only when you want to recreate the docs/it deletes the ):
+	 ```
+	 make clean html
+	 make html
+	 ```
+
+2. Now you can open and run 'index.html' inside 'docs/_build/html' folder to see the generated docs!
+
+
+***
+
+
+## Troubleshooting:
+
+ **Error Unexpected indentation**:
+	You can solve this issue by adding one new line after the first line of the comment title inside a function. 
+	Also the comment with ```"""``` must be in the first and in the last written line.
 	
-	- add these extensions or more (optional except for the first one):
-		extensions = [
-    			'sphinx.ext.autodoc',
-    			'sphinx.ext.viewcode',
-    			'sphinx.ext.napoleon'
-			]	
 
-	- change html theme (optional):
-		html_theme = 'sphinx_rtd_theme'
+From this kind of comment:
 
+	"""
+	Generic widget for input of several variables.
+	It takes as input:
+	"""
 
-Return in the PZero folder:
-	cd ..
+To this one:
 
-Create auto-doc:
-	sphinx-apidoc -o . ../pzero
+	""" Generic widget for input of several variables.
 
-
-Add 'modules' inside index "index.rst":
-	.. toctree::
-   	:maxdepth: 2
-   	:caption: Contents:
-
-   	modules
-
-Generate html pages with documentation:
-	make html
-
-Everytime you modify the code and want to recreate the docs run this command before "make html":
-	make clean html
-
-Now you can open 'index.html' inside 'docs/_build/html' folder and see the docs!
-
-
-Errors:
-	Unexpected indentation.
-	You can solve this issue by adding one newline after the first line of the comment title inside a function. 
-	Also the comment """ must be in the first and in the last written line
+	It takes as input:"""
 	
-	Ex.
-	From this:
-		error - Unexpected indentation:
-		"""
-		Generic widget for input of several variables.
-		It takes as input:
-		"""
-
-	To this:
-		"""Generic widget for input of several variables.
-
-		It takes as input:"""
-

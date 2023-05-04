@@ -8,4 +8,4 @@ To start discussing about the project or solving issues go [here](https://github
 
 If you want to generate the automatic documentation follow this [guide](https://github.com/andrea-bistacchi/PZero/wiki/How-to-generate-automatic-documentation#generate-automatic-documentation).
 
-If you want to install or test PZero follow this [guide](https://github.com/andrea-bistacchi/PZero/wiki/How-to-test-PZero).
+If you want to test PZero follow this [guide](https://github.com/andrea-bistacchi/PZero/wiki/How-to-test-PZero).

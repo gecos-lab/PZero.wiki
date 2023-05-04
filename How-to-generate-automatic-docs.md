@@ -4,7 +4,7 @@
 
 ***
 
-### Note: 
+### Notes: 
 If you have already installed on your OS ```sphinx``` and ```sphinx_rtd_theme``` and already downloaded ```PZero``` from GitHub you can skip the Installation and Configuration steps, go here to the [generation step](https://github.com/andrea-bistacchi/PZero/wiki/How-to-generate-automatic-documentation#generate-automatic-documentation)!
 
 ***

@@ -171,3 +171,11 @@ The ***assert*** keyword lets you test if a condition in your code returns True,
       
        @pytest.mark.skip(reason="ViewMap has no attribute 'entity_remove_selected")
        def test_initialize_menu_tools(self, qtbot):
+
+
+***
+
+
+## Automatic Testing/Continuous Integration:
+TODO
+

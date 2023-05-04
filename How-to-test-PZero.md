@@ -8,7 +8,7 @@
 ### Note: 
 If you have already installed on your OS ```pytest``` and activated Pzero's conda environment you can skip the Installation step, go here to the [Testing step](https://github.com/andrea-bistacchi/PZero/wiki/How-to-test-PZero#testing-manually)!
 
-If you want to create tests and you have already installed pytest, go [here]():
+If you want to create tests and you have already installed pytest, go [here](https://github.com/andrea-bistacchi/PZero/wiki/How-to-test-PZero#guidelines-for-creating-a-test-with-pytest):
 
 ***
 
@@ -159,3 +159,15 @@ The ***assert*** keyword lets you test if a condition in your code returns True,
            @pytest.fixture
            def test_shown_table(self, qtbot):
        ```
+   3. sometimes on your local machine the tests don't run if we have the fixture annotation for qtbot, in that case, you can comment it but ***remember*** to uncomment it before pushing it to GitHub, because the annotation it's needed when running GitHub Actions:
+       ```
+           # @pytest.fixture
+           def test_shown_table(self, qtbot):
+       ```
+
+
+* If you need to skip a test you can use this annotation:
+
+      
+       @pytest.mark.skip(reason="ViewMap has no attribute 'entity_remove_selected")
+       def test_initialize_menu_tools(self, qtbot):

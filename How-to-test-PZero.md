@@ -175,7 +175,3 @@ The ***assert*** keyword lets you test if a condition in your code returns True,
 
 ***
 
-
-## Automatic Testing/Continuous Integration:
-TODO
-

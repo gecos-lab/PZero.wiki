@@ -146,3 +146,16 @@ The ***assert*** keyword lets you test if a condition in your code returns True,
         # check if the uid inserted is in the uids of the collection
         assert entity['uid'] in collection.get_uids()
    ```
+
+
+* When you need to test a method or a class using PyQt you need to:
+
+   1. import pytest at the beginning of the test file:
+       ```
+           import pytest
+       ```
+   2. add the fixture annotation before a method and qtbot inside that method:
+       ```
+           @pytest.fixture
+           def test_shown_table(self, qtbot):
+       ```

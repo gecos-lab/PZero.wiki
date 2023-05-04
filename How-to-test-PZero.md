@@ -6,7 +6,7 @@
 ***
 
 ### Note: 
-If you have already installed on your OS ```pytest``` you can skip the Installation step, go here to the [Testing step](https://github.com/andrea-bistacchi/PZero/wiki/How-to-test-PZero#testing-manually)!
+If you have already installed on your OS ```pytest``` and activated Pzero's conda environment you can skip the Installation step, go here to the [Testing step](https://github.com/andrea-bistacchi/PZero/wiki/How-to-test-PZero#testing-manually)!
 
 ***
 
@@ -43,7 +43,7 @@ If you have already installed on your OS ```pytest``` you can skip the Installat
     pytest
    ```
 
-3. For running a single test:
+3. Running a single test:
 
    * go inside "tests" folder:
 
@@ -56,3 +56,20 @@ If you have already installed on your OS ```pytest``` you can skip the Installat
       ```
       pytest -q test_example.py
       ```
+
+
+4. Optional commands:
+
+   * running pytest and get the test coverage:
+
+      ```
+      pytest --cov
+      ```
+  
+   * running pytest and get all the fixtures for each test:
+
+      ```
+      pytest --cov
+      ```
+   * if you want to see how to run pytest in other ways see the [official docs](https://docs.pytest.org/en/7.1.x/how-to/usage.html#other-ways-of-calling-pytest)
+

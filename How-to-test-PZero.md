@@ -5,7 +5,7 @@
 
 ***
 
-### Note: 
+### Notes: 
 If you have already installed on your OS ```pytest``` and activated Pzero's conda environment you can skip the Installation step, go here to the [Testing step](https://github.com/andrea-bistacchi/PZero/wiki/How-to-test-PZero#testing-manually)!
 
 If you want to create tests and you have already installed pytest, go [here](https://github.com/andrea-bistacchi/PZero/wiki/How-to-test-PZero#guidelines-for-creating-a-test-with-pytest):

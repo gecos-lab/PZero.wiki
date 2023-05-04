@@ -6,7 +6,7 @@
 ***
 
 ### Note: 
-If you have already installed on your OS ```pytest``` you can skip the Installation step, go here to the [Testing step](https://github.com/andrea-bistacchi/PZero/wiki/How-to-generate-automatic-documentation#generate-automatic-documentation)!
+If you have already installed on your OS ```pytest``` you can skip the Installation step, go here to the [Testing step](https://github.com/andrea-bistacchi/PZero/wiki/How-to-test-PZero#testing-manually)!
 
 ***
 

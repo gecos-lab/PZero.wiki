@@ -69,7 +69,7 @@ If you have already installed on your OS ```pytest``` and activated Pzero's cond
    * running pytest and get all the fixtures for each test:
 
       ```
-      pytest --cov
+      pytest --fixtures
       ```
    * if you want to see how to run pytest in other ways see the [official docs](https://docs.pytest.org/en/7.1.x/how-to/usage.html#other-ways-of-calling-pytest)
 

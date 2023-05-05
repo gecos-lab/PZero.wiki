@@ -85,7 +85,23 @@ Workflows are defined in the ***.github/workflows*** directory in a repository, 
         Actually, I will explain each step:
 
         1. Checkout Repo: it uses **actions/checkout@v3**, a predefined action created by GitHub that checks out your repository under $GITHUB_WORKSPACE, so your workflow can access it. Reference [here](https://github.com/actions/checkout).
-        2. Create Conda Environment: it uses **conda-incubator/setup-miniconda@v2**, a predefined action created that sets up a base conda environment. It's used also inside "PyVista" because it's lightweight and fast. Reference [here](https://github.com/conda-incubator/setup-miniconda).
+        2. Create Conda Environment: it uses **conda-incubator/setup-miniconda@v2**, a predefined action created that sets up a base conda environment. It's used also inside PyVista because it's lightweight and fast. Reference [here](https://github.com/conda-incubator/setup-miniconda).
         3. Test with pytest: it runs two commands from the OS terminal, the first one is to install pytest-html extension with conda and the other one is to run `pytest` with `--html` flag on the `tests` folder
 
+        There are more commands and a lot of possibilities to customize the steps if you want to go more in-depth follow the official [guide](https://docs.github.com/en/actions). Other ideas can be to check other repositories like [Pyvista](https://github.com/pyvista/pyvista/tree/main/.github/workflows).
+
+
+***
+
+
+## Choices made inside 'testing.yml'
+
+1. Usage of ```action conda-incubator/setup-miniconda``` with mamba instead of conda terminal commands like:
+
+```
+conda env create -n pzero -f environment.yml
+conda activate pzero
+```
+
+   The main reason was to save time and mamba combined with ```setup-miniconda``` action really speeds up the environment installation in all the available OS (Ubuntu, Windows, macOS).
 

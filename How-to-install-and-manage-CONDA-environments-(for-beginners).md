@@ -30,6 +30,8 @@ Optional: You can install VSCode from Anaconda Navigator or downloading from [th
 
 To add a link to the Anaconda Prompt, and Jupyter Notebook and Lab in the Windows right-click context menu, useful to launch them from within any folder, follow the instructions in [conda_shortcuts](https://github.com/andrea-bistacchi/conda_shortcuts).
 
+Instructions for installing conda on Linux can be found in **[this quick guide](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html)**. 
+
 _With this you have a fully working Anaconda development environment._
 
 

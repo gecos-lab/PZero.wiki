@@ -1,4 +1,4 @@
-**Installation on macOS**
+### Installation on macOS
 
 We recommend using Anaconda as [explained here](https://github.com/andrea-bistacchi/PZero/wiki/How-to-install-and-manage-CONDA-environments-(for-beginners)).
 
@@ -63,8 +63,6 @@ These should be the same packages listed in the ["from history" conda environmen
 
 ### Installation on Linux (debian) using pip
 
-## Pip installaton
-
 For Debian based Linux distros pip can be installed using the apt package manager.
 
 1. **Check if packages and dependencies need to be upgraded (routine check):**
@@ -80,9 +78,7 @@ sudo apt upgrade
 sudo apt install python3-pip
 ```
 
-## Install requirements with pip
-
-To install the required python3 modules we can just run:
+Then to install the python3 modules required by pzero we can just run:
 
 ```bash
 pip3 install -r ./envs/requirements.txt

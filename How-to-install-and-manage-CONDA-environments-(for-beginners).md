@@ -26,7 +26,11 @@ Optional: You can install VSCode from Anaconda Navigator or downloading from [th
 
 To add a link to the Anaconda Prompt, and Jupyter Notebook and Lab in the Windows right-click context menu, useful to launch them from within any folder, follow the instructions in [conda_shortcuts](https://github.com/andrea-bistacchi/conda_shortcuts).
 
-With this you have a fully working Anaconda development environment.
+_With this you have a fully working Anaconda development environment._
+
+
+***
+
 
 **2) How to create the standard PZero environment used in this project:**
 
@@ -64,7 +68,13 @@ conda env export --from-history > "./PZero/envs/std-environment.yml"
 conda env export > "./PZero/envs/environment.yml"
 ```
 
-Standard users can stop here.
+To write or reformat clean Python code for PZero, we use the [BlackConnect plugin](https://plugins.jetbrains.com/plugin/14321-blackconnect) in PyCharm, that can be installed from PyCharm > Settings > Tools > External Tools. After installing, it should be find under Tools > BlackConnect (if the blackd package is installed as in the pzero environment), otherwise check in PyCharm > Settings > Tools > BlackConnect.
+
+_Standard users can stop here._
+
+
+***
+
 
 **3) How to manage conda environments:**
 

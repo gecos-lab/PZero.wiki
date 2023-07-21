@@ -1,5 +1,9 @@
 **This WIKI summarizes how to set up a working Anaconda development environment as we use it to develop PZero.**
 
+
+***
+
+
 **1) Install Anaconda3 as single user from installer:**
 
 Download Anaconda 3 from https://www.anaconda.com/distribution/#download-section and install as single user (system-wide installation is to be avoided since it causes problems with PATH and permissions).

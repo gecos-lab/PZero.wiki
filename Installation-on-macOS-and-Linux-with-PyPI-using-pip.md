@@ -61,7 +61,10 @@ pip3 install -r .envs/requirements.txt
 These should be the same packages listed in the ["from history" conda environment file](https://github.com/andrea-bistacchi/PZero/blob/master/envs/std-environment.yml).
 
 
-### Installation on Linux (debian) using pip
+***
+
+
+### Installation on Linux (Debian) using pip
 
 For Debian based Linux distros pip can be installed using the apt package manager.
 

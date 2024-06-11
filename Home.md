@@ -8,4 +8,4 @@ Coding style is discussed [here]().
 
 If you want to generate the automatic documentation follow this [guide](https://github.com/gecos-lab/PZero/wiki/How-to-generate-automatic-docs).
 
-Automatic tests are discussed in this [guide](https://github.com/gecos-lab/PZero/wiki/How-to-test-PZero) and Continuous Integration is discussed [here](https://github.com/andrea-bistacchi/PZero/wiki/How-to-CI-with-GitHub-Actions).
+Automatic tests are discussed in this [guide](https://github.com/gecos-lab/PZero/wiki/How-to-test-PZero) and Continuous Integration is discussed [here](https://github.com/gecos-lab/PZero/wiki/Continuous-Integration-with-GitHub-Actions).

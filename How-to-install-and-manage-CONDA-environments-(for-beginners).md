@@ -8,7 +8,9 @@
 
 Download Anaconda 3 from https://www.anaconda.com/distribution/#download-section and install as single user (system-wide installation is to be avoided since it causes problems with PATH and permissions).
 
-Then from the Anaconda terminal upgrade:
+In case of any problem with a previous Anaconda installation, you can clean it following [these notes](https://github.com/gecos-lab/PZero/wiki/How-to-completely-clean-your-CONDA-installation-(for-beginners)).
+
+Then from the Anaconda terminal upgrade all:
 
 ```
 conda update conda
@@ -22,11 +24,7 @@ Then test Anaconda Navigator:
 anaconda-navigator
 ```
 
-Included in this installation you have a base environment with standard Python tools (check with `conda list`).
-
-Recommended: You can install PyCharm from Anaconda Navigator or downloading from [the JetBrains site](https://www.jetbrains.com/pycharm/). An academic license [can be requested here](https://www.jetbrains.com/shop/eform/students). For PZero we tend to use PyCharm.
-
-Optional: You can install VSCode from Anaconda Navigator or downloading from [the Microsoft site](https://code.visualstudio.com/).
+Included in this installation you have a `base` environment with standard Python tools (check with `conda list`).
 
 To add a link to the Anaconda Prompt, and Jupyter Notebook and Lab in the Windows right-click context menu, useful to launch them from within any folder, follow the instructions in [conda_shortcuts](https://github.com/andrea-bistacchi/conda_shortcuts).
 
@@ -73,8 +71,6 @@ The resulting .yml files can been saved into the repository:
 conda env export --from-history > "./PZero/envs/std-environment.yml"
 conda env export > "./PZero/envs/environment.yml"
 ```
-
-To write or reformat clean Python code for PZero, we use the [BlackConnect plugin](https://plugins.jetbrains.com/plugin/14321-blackconnect) in PyCharm, that can be installed from PyCharm > Settings > Tools > External Tools. After installing, it should be find under Tools > BlackConnect (if the blackd package is installed as in the pzero environment), otherwise check in PyCharm > Settings > Tools > BlackConnect.
 
 _Standard users can stop here._
 

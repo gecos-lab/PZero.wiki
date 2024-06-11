@@ -63,8 +63,10 @@ Alternatively you can create the pzero environment importing a .yml file:
 
 ```
 conda env create -n pzero -f ./PZero/envs/environment.yml
+
 #or
-conda env create -n pzero -f ./PZero/envs/environment.yml
+
+conda env create -n pzero -f ./PZero/envs/std-environment.yml
 ```
 
 The resulting environment can been saved into the repository as a .yml file:

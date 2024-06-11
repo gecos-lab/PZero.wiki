@@ -4,7 +4,7 @@ To install and run the PZero source code follow [these instructions](https://git
 
 To discuss about PZero, ask questions or submit issues go to [issues](https://github.com/gecos-lab/PZero/issues).
 
-Coding style is discussed [here](https://github.com/gecos-lab/PZero/wiki/PZero-code-style-&-formatting).
+For **developers**, coding style is [detailed here](https://github.com/gecos-lab/PZero/wiki/PZero-code-style-&-formatting), and other important details, such as how to import modules, are [discussed here]().
 
 If you want to generate the automatic documentation follow this [guide](https://github.com/gecos-lab/PZero/wiki/How-to-generate-automatic-docs).
 

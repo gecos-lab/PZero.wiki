@@ -1,20 +1,18 @@
-# How to use Sphinx to generate automatic documentation
-
 [Sphinx](https://www.sphinx-doc.org/en/master/) is a tool for generating automatic documentation, it uses the [reStructuredText](https://docutils.sourceforge.io/rst.html) markup language by default, and can read [MyST markdown](https://www.sphinx-doc.org/en/master/usage/markdown.html#markdown) via third-party extensions. Both of these are powerful and straightforward to use and have functionality for complex documentation and publishing workflows. They both build upon [Docutils](https://docutils.sourceforge.io/) to parse and write documents.
 
 ***
 
 ### Notes: 
-If you have already installed on your OS ```sphinx``` and ```sphinx_rtd_theme``` and already downloaded ```PZero``` from GitHub you can skip the Installation and Configuration steps, go here to the [generation step](https://github.com/andrea-bistacchi/PZero/wiki/How-to-generate-automatic-documentation#generate-automatic-documentation)!
+If you have already installed on your OS `sphinx` and `sphinx_rtd_theme`, and already downloaded PZero from GitHub, you can skip the Installation and Configuration steps, and go directly here to the [generation step](https://github.com/andrea-bistacchi/PZero/wiki/How-to-generate-automatic-documentation#generate-automatic-documentation)!
 
 ***
 
 ## Installation from scratch:
 
-1. Install sphinx and sphinx_rtd_theme
+1. Install sphinx and sphinx_rtd_theme with conda (or pip):
 
    ```
-    conda/pip install sphinx sphinx_rtd_theme
+    conda install sphinx sphinx_rtd_theme
    ```
 
 
@@ -23,7 +21,7 @@ If you have already installed on your OS ```sphinx``` and ```sphinx_rtd_theme```
     mkdir docs
    ```
 
-3. Enter inside the folder and run sphinx-quickstart:
+3. Enter the docs folder and run sphinx-quickstart:
    ```	
     cd docs
     sphinx-quickstart

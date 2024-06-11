@@ -71,7 +71,10 @@ The resulting environment can been saved into the repository as a .yml file:
 
 ```
 conda env export --from-history > "./PZero/envs/std-environment.yml"
+# this option saves the short list of libraries as in the install command above
+
 conda env export > "./PZero/envs/environment.yml"
+# this option saves all libraries with version explicitly specified
 ```
 
 _Standard users can stop here._

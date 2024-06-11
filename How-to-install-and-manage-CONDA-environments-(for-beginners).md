@@ -45,10 +45,12 @@ conda activate base
 conda remove --name pzero --all
 ```
 
-Create a new pzero environment from scratch:
+Create a new pzero environment from scratch (as of July 5th 2023):
 
 ```
 conda update -n base -c conda-forge conda
+conda activate base
+conda remove --name pzero --all
 conda create -n pzero python=3.8
 conda activate pzero
 conda config --env --set channel_priority strict
@@ -65,7 +67,7 @@ conda env create -n pzero -f ./PZero/envs/environment.yml
 conda env create -n pzero -f ./PZero/envs/environment.yml
 ```
 
-The resulting .yml files can been saved into the repository:
+The resulting environment can been saved into the repository as a .yml file:
 
 ```
 conda env export --from-history > "./PZero/envs/std-environment.yml"

@@ -1,6 +1,6 @@
 # Importing modules
 
-Do not import modules in a generic way (e.g `import numpy`)!
+**Do not import modules in a generic way** (e.g `import numpy`)!
 
 Import classes as `from <module> import <class>` or `from <module> import <class as ...>` to avoid importing a lot of non-necessary classes.
 

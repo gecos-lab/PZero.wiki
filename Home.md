@@ -1,6 +1,6 @@
 # The PZero Wiki
 
-To install PZero go to the [README PAGE](https://github.com/gecos-lab/PZero/blob/master/README.md) and follow the instructions.
+To install and run the PZero source code follow [these instructions](https://github.com/gecos-lab/PZero/wiki/Installing-PZero-source-code-with-Anaconda-and-PyCharm).
 
 To discuss about PZero, ask questions or submit issues go to [issues](https://github.com/gecos-lab/PZero/issues).
 

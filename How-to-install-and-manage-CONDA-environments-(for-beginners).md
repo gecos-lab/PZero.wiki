@@ -72,11 +72,11 @@ conda env create -n pzero -f ./PZero/envs/std-environment.yml
 The resulting environment can been saved into the repository as a .yml file:
 
 ```
-conda env export --from-history > "./PZero/envs/std-environment.yml"
 # this option saves the short list of libraries as in the install command above
+conda env export --from-history > "./PZero/envs/std-environment.yml"
 
-conda env export > "./PZero/envs/environment.yml"
 # this option saves all libraries with version explicitly specified
+conda env export > "./PZero/envs/environment.yml"
 ```
 
 _Standard users can stop here._
@@ -91,7 +91,9 @@ If you have an environment.yml file to set up the conda environment, in a conda 
 
 ```
 conda env create -n pzero -f environment.yml  (full environment specification, works for Windows and maybe for other OS's)
+
 #or
+
 conda env create -n pzero -f std-environment.yml  ("from history" environment specification, works for all OS's)
 ```
 
@@ -99,7 +101,9 @@ Otherwise create the environment with a base configuration with:
 
 ```
 conda create -n pzero
+
 #or
+
 conda create --name pzero
 ```
 
@@ -130,7 +134,9 @@ The pattern to install packages with conda or pip is:
 
 ```
 conda install scipy=0.15.0
+
 # or
+
 python -m pip install scipy=0.15.0
 ```
 
@@ -172,7 +178,7 @@ conda env export > environment.yml
 Exporting an environment "from history" is more reliable across platforms:
 
 ```
-conda env export --from-history > environment.yml
+conda env export --from-history > std-environment.yml
 ```
 
 This will only include packages that you have explicitly asked for, solving for platform-specific dependencies, as opposed to including every package in your environment, avoiding to introduce packages that may not be compatible across platforms.  
@@ -180,7 +186,9 @@ This will only include packages that you have explicitly asked for, solving for 
 To remove an environment and all its packages:
 ```
 conda remove --name <my_env> --all
+
 #or
+
 conda env remove --name <my_env>
 ```
 

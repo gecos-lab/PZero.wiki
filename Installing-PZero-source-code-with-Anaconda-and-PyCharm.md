@@ -4,7 +4,9 @@ To develop PZero code, we use [PyCharm](https://www.jetbrains.com/pycharm/). Not
 
 Alternatively PyPi could be used in macOS and Linux as [discussed here](https://github.com/gecos-lab/PZero/wiki/Installation-on-macOS-and-Linux-with-PyPI-using-pip), but this option is **not supported** and can result in **non-standard environments**.
 
-Then you can start PZero from PyCharm or from the terminal with:
+An alternative option for the IDE is [VSCode](https://code.visualstudio.com/), but this option is **not supported**.
+
+Once you have set up, you can start PZero from PyCharm or from the terminal with:
 
 ```
 python pzero.py

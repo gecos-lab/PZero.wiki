@@ -55,7 +55,7 @@ conda env create -n pzero -f ./PZero/envs/environment.yml
 conda env create -n pzero -f ./PZero/envs/environment-from-hystory.yml
 ```
 
-_Standard users can stop here._
+_Standard users and developers can stop here._
 
 To manage conda environments, refer to the notes in the ./PZero/envs/ that are regularly updated.
 

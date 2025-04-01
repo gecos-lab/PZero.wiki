@@ -48,11 +48,11 @@ conda remove --name pzero --all
 Then install a new pzero environment from a YML file in the ./Pzero/envs/ folder:
 
 ```
-conda env create -n pzero -f ./PZero/envs/environment.yml
+conda env create -n pzero -f ./PZero/envs/pzero-env.yml
 
 #or
 
-conda env create -n pzero -f ./PZero/envs/environment-from-hystory.yml
+conda env create -n pzero -f ./PZero/envs/pzero-env-from-history.yml
 ```
 
 _Standard users and developers can stop here._

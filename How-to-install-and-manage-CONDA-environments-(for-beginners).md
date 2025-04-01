@@ -6,7 +6,7 @@
 
 **1) Install Anaconda3 as single user from installer:**
 
-Download Anaconda 3 from https://www.anaconda.com/distribution/#download-section and install as single user (system-wide installation is to be avoided since it causes problems with PATH and permissions).
+Download Anaconda or Conda from https://www.anaconda.com/download or https://docs.conda.io/projects/conda/en/latest/index.html and install as single user (system-wide installation is to be avoided since it causes problems with PATH and permissions).
 
 In case of any problem with a previous Anaconda installation, you can clean it following [these notes](https://github.com/gecos-lab/PZero/wiki/How-to-completely-clean-your-CONDA-installation-(for-beginners)).
 

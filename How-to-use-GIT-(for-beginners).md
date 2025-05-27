@@ -22,6 +22,7 @@ This is needed just the first time you add a new repository.
 
 ```
 git config --global user.name 'your username'
+git config --global user.email 'your email'
 git config --global user.password 'your password'
 ```
 

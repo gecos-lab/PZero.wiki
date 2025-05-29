@@ -4,7 +4,7 @@ To develop PZero code, we use [PyCharm](https://www.jetbrains.com/pycharm/). Not
 
 Our code is automatically formatted with Black as [explained here](https://github.com/gecos-lab/PZero/wiki/PZero-code-style-&-formatting).
 
-GitHub versioning can be managed from the standard [Git command line](https://github.com/gecos-lab/PZero/wiki/How-to-use-GIT-(for-beginners)) or with the [PyCharm Git menu](https://www.jetbrains.com/help/pycharm/using-git-integration.html).
+GitHub versioning can be managed from the standard [Git command line](https://github.com/gecos-lab/PZero/wiki/How-to-use-GIT) or with the [PyCharm Git menu](https://www.jetbrains.com/help/pycharm/using-git-integration.html).
 
 Alternatively, an **[Anaconda](https://www.anaconda.com/download/success)** or [Miniconda](https://www.anaconda.com/download/success) virtual environment can be created as [explained here](https://github.com/gecos-lab/PZero/wiki/How-to-install-and-manage-CONDA-environments-(for-beginners)), but this option is **no more supported** and can result in **non-standard environments**.
 

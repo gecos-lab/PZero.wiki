@@ -45,18 +45,8 @@ conda activate base
 conda remove --name pzero --all
 ```
 
-Then install a new pzero environment from a YML file in the ./Pzero/envs/ folder:
+Then install a new pzero environment from the PyPi requirements.txt file:
 
 ```
-conda env create -n pzero -f ./PZero/envs/pzero-env.yml
-
-#or
-
-conda env create -n pzero -f ./PZero/envs/pzero-env-from-history.yml
+conda create --name foo_env --file requirements.txt
 ```
-
-_Standard users and developers can stop here._
-
-To manage conda environments, refer to the notes in the ./PZero/envs/ that are regularly updated.
-
-

@@ -48,5 +48,5 @@ conda remove --name pzero --all
 Then install a new pzero environment from the PyPi requirements.txt file:
 
 ```
-conda create --name foo_env --file requirements.txt
+conda create --name pzero --file requirements.txt
 ```

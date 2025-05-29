@@ -20,7 +20,7 @@ If you do not have a development with Python, pip and venv, you must set it up.
 
 # Windows
 
-Here you need to download Python 3.12 [from here](https://www.python.org/downloads/windows/) and install it.
+Here you need to download Python 3.12 [from here](https://www.python.org/downloads/windows/) and install it. Installing for all users and including the setup of environment variables seems to make things easier in later stages, but is not strictly necessary.
 
 Then you must run it in a terminal, simply calling `python` or `py` to test that it works, and install pip (if not already installed) with `python -m ensurepip`. For more advanced tasks, e.g. modifying a virtual environment, also `pip-tools` might be needed.
 

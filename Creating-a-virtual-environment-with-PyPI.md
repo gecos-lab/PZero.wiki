@@ -7,7 +7,7 @@ If you already have a working development environment with Python, pip and venv 
 ```
 python -m venv .venv --python=python3.12
 .venv\Scripts\activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 This creates a new Python 3.12 virtual environment in the .venv sub-folder of the PZero folder, activates it, and install all the libraries listed in requirements.txt.

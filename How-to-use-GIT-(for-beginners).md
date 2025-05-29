@@ -4,7 +4,9 @@ On Windows install [Git for Windows](https://git-scm.com/download/win). On Linux
 
 Other GIT clients are listed at [git-scm.com](https://git-scm.com/).
 
-[GitHub Desktop](https://desktop.github.com/) is a GUI GIT client aimed at "focus on what matters instead of fighting with Git". However the classical command-line GIT can be more clear and effective. Maybe a better option is to use the [GIT tools in PyCharm](https://www.jetbrains.com/help/pycharm/using-git-integration.html).
+[GitHub Desktop](https://desktop.github.com/) is a GUI GIT client aimed at "focus on what matters instead of fighting with Git". However the classical command-line GIT can be more clear and effective.
+
+If you are planning to develop PZero code for some time, the best option is to use the [GIT tools in PyCharm](https://www.jetbrains.com/help/pycharm/using-git-integration.html).
 
 Instructions below summarize some common usage of the command-line client (valid for all operating systems).
 

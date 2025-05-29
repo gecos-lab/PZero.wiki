@@ -6,7 +6,7 @@ Our code is automatically formatted with Black as [explained here](https://githu
 
 GitHub versioning can be managed from the standard [Git command line](https://github.com/gecos-lab/PZero/wiki/How-to-use-GIT-(for-beginners)) or with the [PyCharm Git menu](https://www.jetbrains.com/help/pycharm/using-git-integration.html).
 
-Alternatively, an **[Anaconda](https://www.anaconda.com/download/success)** or [Miniconda](https://www.anaconda.com/download/success) virtual environment can be created as [explained here](https://github.com/gecos-lab/PZero/wiki/How-to-install-and-manage-CONDA-environments), but this option is **no more supported** and can result in **non-standard environments**.
+Alternatively, an **[Anaconda](https://www.anaconda.com/download)** or [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main) virtual environment can be created as [explained here](https://github.com/gecos-lab/PZero/wiki/How-to-install-and-manage-CONDA-environments), but this option is **no more supported** and can result in **non-standard environments**.
 
 An alternative option for the IDE is [VSCode](https://code.visualstudio.com/), but this option is **not supported**.
 

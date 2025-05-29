@@ -1,5 +1,7 @@
 # The PZero Wiki
 
+The overall structure of PZero is [described here](https://github.com/gecos-lab/PZero/wiki/PZero-codebase-structure).
+
 To install and run the PZero source code follow [these instructions](https://github.com/gecos-lab/PZero/wiki/Creating-a-PZero-development-environment-with-PyPi).
 
 To discuss about PZero, ask questions or submit issues go to [issues](https://github.com/gecos-lab/PZero/issues).

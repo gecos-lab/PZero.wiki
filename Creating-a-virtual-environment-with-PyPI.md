@@ -5,7 +5,7 @@ The first steps might be different depending on your operating system and on wha
 If you already have a working development environment with Python, pip and venv you can create the virtual environment needed by PZero by running in a terminal (within the PZero folder):
 
 ```
-python -m venv .venv --python=python3.12
+python -m venv .venv
 .venv\Scripts\activate
 python -m pip install -r requirements.txt
 ```

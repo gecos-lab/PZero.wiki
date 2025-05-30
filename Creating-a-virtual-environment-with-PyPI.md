@@ -20,11 +20,15 @@ If you do not have a development with Python, pip and venv, you must set it up.
 
 # Windows
 
-Here you need to download Python 3.12 [from here](https://www.python.org/downloads/windows/) and install it. Installing for all users is not necessary, but including the setup of the PATH environment variable seems to make things easier in later stages. PATH will typically include: `C:Users\<your user>\AppData\Local\Programs\Python\Python312\Scripts\`
-`C:\Users\<your user>\AppData\Local\Programs\Python\Python312\`
-`C:\Users\<your user>\AppData\Local\Programs\Python\Launcher\`
+Here you need to download Python 3.12 [from here](https://www.python.org/downloads/windows/) and install it. Installing for all users is not necessary, but including the setup of the PATH environment variable seems to make things easier in later stages. PATH will typically include:
 
-Then you must run it in a terminal, simply calling `python` or `py` to test that it works, and install pip (if not already installed) with `python -m ensurepip`. For more advanced tasks, e.g. modifying a virtual environment, also `pip-tools` might be needed.
+```
+C:Users\<your user>\AppData\Local\Programs\Python\Python312\Scripts\
+C:\Users\<your user>\AppData\Local\Programs\Python\Python312\
+C:\Users\<your user>\AppData\Local\Programs\Python\Launcher\
+```
+
+Then you must run Python in a terminal, simply calling `python` or `py` to test that it works and show the release number, and install pip (if not already installed) with `python -m ensurepip`. For more advanced tasks, e.g. modifying a virtual environment, also `pip-tools` might be needed.
 
 On Windows, you are now ready to create the virtual environment as discussed above.
 

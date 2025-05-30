@@ -20,9 +20,7 @@ If you do not have a development with Python, pip and venv, you must set it up.
 
 # Windows
 
-Here you need to download Python 3.12 [from here](https://www.python.org/downloads/windows/) and install it. Installing for all users is not necessary, but including the setup of the PATH environment variable seems to make things easier in later stages. PATH will typically include:
-
-`C:Users\<your user>\AppData\Local\Programs\Python\Python312\Scripts\`
+Here you need to download Python 3.12 [from here](https://www.python.org/downloads/windows/) and install it. Installing for all users is not necessary, but including the setup of the PATH environment variable seems to make things easier in later stages. PATH will typically include: `C:Users\<your user>\AppData\Local\Programs\Python\Python312\Scripts\`
 `C:\Users\<your user>\AppData\Local\Programs\Python\Python312\`
 `C:\Users\<your user>\AppData\Local\Programs\Python\Launcher\`
 

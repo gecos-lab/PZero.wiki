@@ -51,6 +51,8 @@ sudo apt install python3-pip
 
 On Linux, you are now ready to create the virtual environment as discussed above.
 
+If you have an old Ubuntu 20.04, the discussion in [text](https://github.com/gecos-lab/PZero/issues/207) can be useful.
+
 # macOS
 
 On macOS, you might need to install a development environment before using Python and PyPi.
